@@ -1,5 +1,5 @@
 # ai-dev-26-sf-cal
-Calendar for events during AI Dev x 25 @ SF
+Calendar for events during AI Dev x 26 @ SF
 
 **Add to your calendar**: Scan the following QR code with your phone camera.
 
