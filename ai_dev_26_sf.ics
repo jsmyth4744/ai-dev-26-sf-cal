@@ -1,0 +1,528 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//AI Dev 26 x SF//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:AI Dev 26 x SF
+X-WR-TIMEZONE:America/Los_Angeles
+X-WR-CALDESC:AI Developer Conference – San Francisco, April 28-29, 2026
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19671029T020000
+END:STANDARD
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19870405T020000
+END:DAYLIGHT
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:aidev26-001@aidev26sf
+SUMMARY:Door Open / Check-in / Breakfast
+DTSTART;TZID=America/Los_Angeles:20260428T070000
+DTEND;TZID=America/Los_Angeles:20260428T090000
+LOCATION:Pier 48\, Shed A\, San Francisco\, CA 94158
+DESCRIPTION:AI Dev 26 x SF – Day 1
+END:VEVENT
+BEGIN:VEVENT
+UID:aidev26-002@aidev26sf
+SUMMARY:Opening Remarks
+DTSTART;TZID=America/Los_Angeles:20260428T090000
+DTEND;TZID=America/Los_Angeles:20260428T091000
+LOCATION:Pier 48\, Shed A\, San Francisco\, CA 94158
+DESCRIPTION:Speaker: Jonathan Heyne (DeepLearning.AI)
+END:VEVENT
+BEGIN:VEVENT
+UID:aidev26-003@aidev26sf
+SUMMARY:Impact of AI on Software
+DTSTART;TZID=America/Los_Angeles:20260428T091000
+DTEND;TZID=America/Los_Angeles:20260428T092500
+LOCATION:Pier 48\, Shed A\, San Francisco\, CA 94158
+DESCRIPTION:Speaker: Anush Elangovan (AMD)
+END:VEVENT
+BEGIN:VEVENT
+UID:aidev26-004@aidev26sf
+SUMMARY:It's Time to Be Right
+DTSTART;TZID=America/Los_Angeles:20260428T092500
+DTEND;TZID=America/Los_Angeles:20260428T094000
+LOCATION:Pier 48\, Shed A\, San Francisco\, CA 94158
+DESCRIPTION:Speaker: Marc Brooker (AWS)
+END:VEVENT
+BEGIN:VEVENT
+UID:aidev26-005@aidev26sf
+SUMMARY:Panel Discussion: Future of Software Engineering
+DTSTART;TZID=America/Los_Angeles:20260428T094000
+DTEND;TZID=America/Los_Angeles:20260428T103500
+LOCATION:Pier 48\, Shed A\, San Francisco\, CA 94158
+DESCRIPTION:Speakers: Michele Catasta (Replit)\, Dan Maloney (LandingAI)\, Richmond Alake (Oracle)\, Joe Reis (Practical Data Media)\, Marina Mogilko [Moderator] (Silicon Valley Girl)
+END:VEVENT
+BEGIN:VEVENT
+UID:aidev26-006@aidev26sf
+SUMMARY:Engineering the Context Layer: Vector Databases Across Cloud\, Edge\, and On-Prem AI
+DTSTART;TZID=America/Los_Angeles:20260428T103500
+DTEND;TZID=America/Los_Angeles:20260428T105000
+LOCATION:Pier 48\, Shed A\, San Francisco\, CA 94158
+DESCRIPTION:Speaker: Emma McGrattan (Actian)
+END:VEVENT
+BEGIN:VEVENT
+UID:aidev26-007@aidev26sf
+SUMMARY:Research to Reality
+DTSTART;TZID=America/Los_Angeles:20260428T105000
+DTEND;TZID=America/Los_Angeles:20260428T110500
+LOCATION:Pier 48\, Shed A\, San Francisco\, CA 94158
+DESCRIPTION:Speaker: Paige Bailey (Google DeepMind)
+END:VEVENT
+BEGIN:VEVENT
+UID:aidev26-008@aidev26sf
+SUMMARY:Keynote – Andrew Ng
+DTSTART;TZID=America/Los_Angeles:20260428T110500
+DTEND;TZID=America/Los_Angeles:20260428T112500
+LOCATION:Pier 48\, Shed A\, San Francisco\, CA 94158
+DESCRIPTION:Speaker: Andrew Ng (DeepLearning.AI)
+END:VEVENT
+BEGIN:VEVENT
+UID:aidev26-009@aidev26sf
+SUMMARY:Game 🎲
+DTSTART;TZID=America/Los_Angeles:20260428T112500
+DTEND;TZID=America/Los_Angeles:20260428T113000
+LOCATION:Pier 48\, Shed A\, San Francisco\, CA 94158
+DESCRIPTION:AI Dev 26 x SF – Day 1
+END:VEVENT
+BEGIN:VEVENT
+UID:aidev26-010@aidev26sf
+SUMMARY:Fireside Chat
+DTSTART;TZID=America/Los_Angeles:20260428T113000
+DTEND;TZID=America/Los_Angeles:20260428T120000
+LOCATION:Pier 48\, Shed A\, San Francisco\, CA 94158
+DESCRIPTION:Speaker: Marc Manara (OpenAI)
+END:VEVENT
+BEGIN:VEVENT
+UID:aidev26-011@aidev26sf
+SUMMARY:Lunch
+DTSTART;TZID=America/Los_Angeles:20260428T120000
+DTEND;TZID=America/Los_Angeles:20260428T130000
+LOCATION:Pier 48\, Shed A\, San Francisco\, CA 94158
+DESCRIPTION:AI Dev 26 x SF – Day 1
+END:VEVENT
+BEGIN:VEVENT
+UID:aidev26-012@aidev26sf
+SUMMARY:[Stage 1] Building Personal AI Agents with Open-Source Models
+DTSTART;TZID=America/Los_Angeles:20260428T130000
+DTEND;TZID=America/Los_Angeles:20260428T140500
+LOCATION:Pier 48\, Shed A\, San Francisco\, CA 94158
+DESCRIPTION:Stage: Next-Gen Tools\nSpeakers: Eda Zhou (AMD)\, Mahdi Ghodsi (AMD)
+END:VEVENT
+BEGIN:VEVENT
+UID:aidev26-013@aidev26sf
+SUMMARY:[Stage 2] The Observability Flywheel: From Traces to Continuously Improving Agents
+DTSTART;TZID=America/Los_Angeles:20260428T130000
+DTEND;TZID=America/Los_Angeles:20260428T134000
+LOCATION:Pier 48\, Shed A\, San Francisco\, CA 94158
+DESCRIPTION:Stage: Agent Observability\, Evaluation & Security\nSpeaker: Harrison Chase (LangChain)
+END:VEVENT
+BEGIN:VEVENT
+UID:aidev26-014@aidev26sf
+SUMMARY:[Stage 3] "The AI Said So?" How to Build Auditable AI Agents Using Context Graphs
+DTSTART;TZID=America/Los_Angeles:20260428T130000
+DTEND;TZID=America/Los_Angeles:20260428T134000
+LOCATION:Pier 48\, Shed A\, San Francisco\, CA 94158
+DESCRIPTION:Stage: Agent Search and Context\nSpeaker: Nyah Macklin (Neo4j)
+END:VEVENT
+BEGIN:VEVENT
+UID:aidev26-015@aidev26sf
+SUMMARY:[Stage 2] Optimize Your Agent's GPA with Coding Agents
+DTSTART;TZID=America/Los_Angeles:20260428T134500
+DTEND;TZID=America/Los_Angeles:20260428T142500
+LOCATION:Pier 48\, Shed A\, San Francisco\, CA 94158
+DESCRIPTION:Stage: Agent Observability\, Evaluation & Security\nSpeaker: Anupam Datta (Snowflake)
+END:VEVENT
+BEGIN:VEVENT
+UID:aidev26-016@aidev26sf
+SUMMARY:[Stage 3] Agentic Search: Everything You Need to Know
+DTSTART;TZID=America/Los_Angeles:20260428T134500
+DTEND;TZID=America/Los_Angeles:20260428T142500
+LOCATION:Pier 48\, Shed A\, San Francisco\, CA 94158
+DESCRIPTION:Stage: Agent Search and Context\nSpeaker: Jeff Huber (Chroma)
+END:VEVENT
+BEGIN:VEVENT
+UID:aidev26-017@aidev26sf
+SUMMARY:[Stage 1] Hands-On Agent Context and Memory Engineering with Oracle AI Database
+DTSTART;TZID=America/Los_Angeles:20260428T141000
+DTEND;TZID=America/Los_Angeles:20260428T151500
+LOCATION:Pier 48\, Shed A\, San Francisco\, CA 94158
+DESCRIPTION:Stage: Next-Gen Tools\nSpeaker: Eli Schilling (Oracle)
+END:VEVENT
+BEGIN:VEVENT
+UID:aidev26-018@aidev26sf
+SUMMARY:[Stage 2] Red Teaming LLM Applications: Systematically Finding Failures in Agents\, RAG\, and Chatbots
+DTSTART;TZID=America/Los_Angeles:20260428T143000
+DTEND;TZID=America/Los_Angeles:20260428T145000
+LOCATION:Pier 48\, Shed A\, San Francisco\, CA 94158
+DESCRIPTION:Stage: Agent Observability\, Evaluation & Security\nSpeaker: Jean-Marie John-Mathews (Giskard)
+END:VEVENT
+BEGIN:VEVENT
+UID:aidev26-019@aidev26sf
+SUMMARY:[Stage 3] Building SRE Agents with the Redis Context Engine
+DTSTART;TZID=America/Los_Angeles:20260428T143000
+DTEND;TZID=America/Los_Angeles:20260428T151000
+LOCATION:Pier 48\, Shed A\, San Francisco\, CA 94158
+DESCRIPTION:Stage: Agent Search and Context\nSpeaker: Aditi Gupta (Redis)
+END:VEVENT
+BEGIN:VEVENT
+UID:aidev26-020@aidev26sf
+SUMMARY:[Stage 2] Observability Agent to Find & Fix Issues in AI Agents
+DTSTART;TZID=America/Los_Angeles:20260428T145500
+DTEND;TZID=America/Los_Angeles:20260428T151500
+LOCATION:Pier 48\, Shed A\, San Francisco\, CA 94158
+DESCRIPTION:Stage: Agent Observability\, Evaluation & Security\nSpeaker: Pratik Verma (Okahu AI)
+END:VEVENT
+BEGIN:VEVENT
+UID:aidev26-021@aidev26sf
+SUMMARY:Coffee Break
+DTSTART;TZID=America/Los_Angeles:20260428T151500
+DTEND;TZID=America/Los_Angeles:20260428T153000
+LOCATION:Pier 48\, Shed A\, San Francisco\, CA 94158
+DESCRIPTION:AI Dev 26 x SF – Day 1
+END:VEVENT
+BEGIN:VEVENT
+UID:aidev26-022@aidev26sf
+SUMMARY:[Stage 1] Closing the Care Gap: Building an Agentic Healthcare Copilot with VectorAI DB
+DTSTART;TZID=America/Los_Angeles:20260428T153000
+DTEND;TZID=America/Los_Angeles:20260428T161000
+LOCATION:Pier 48\, Shed A\, San Francisco\, CA 94158
+DESCRIPTION:Stage: Agent Memory Engineering\nSpeakers: William Imoh (Hackmamba)\, Charlie Wood (Actian)
+END:VEVENT
+BEGIN:VEVENT
+UID:aidev26-023@aidev26sf
+SUMMARY:[Stage 2] Better Agents with Better Data: How Leading AI Teams Ingest Unstructured Data at Scale
+DTSTART;TZID=America/Los_Angeles:20260428T153000
+DTEND;TZID=America/Los_Angeles:20260428T161000
+LOCATION:Pier 48\, Shed A\, San Francisco\, CA 94158
+DESCRIPTION:Stage: Agent Data Foundations\nSpeaker: Adit Abraham (Reducto)
+END:VEVENT
+BEGIN:VEVENT
+UID:aidev26-024@aidev26sf
+SUMMARY:[Stage 3] Your Agents Should Be Durable
+DTSTART;TZID=America/Los_Angeles:20260428T153000
+DTEND;TZID=America/Los_Angeles:20260428T161000
+LOCATION:Pier 48\, Shed A\, San Francisco\, CA 94158
+DESCRIPTION:Stage: Agent Reliability and Durability\nSpeaker: Melissa Herrera (Temporal Technologies\, Inc)
+END:VEVENT
+BEGIN:VEVENT
+UID:aidev26-025@aidev26sf
+SUMMARY:[Stage 1] What's New and What's Next in AI
+DTSTART;TZID=America/Los_Angeles:20260428T161500
+DTEND;TZID=America/Los_Angeles:20260428T165500
+LOCATION:Pier 48\, Shed A\, San Francisco\, CA 94158
+DESCRIPTION:Stage: Agent Memory Engineering\nSpeaker: Paige Bailey (Google DeepMind)
+END:VEVENT
+BEGIN:VEVENT
+UID:aidev26-026@aidev26sf
+SUMMARY:[Stage 2] File Systems Are the New Primitive for AI Agents
+DTSTART;TZID=America/Los_Angeles:20260428T161500
+DTEND;TZID=America/Los_Angeles:20260428T165500
+LOCATION:Pier 48\, Shed A\, San Francisco\, CA 94158
+DESCRIPTION:Stage: Agent Data Foundations\nSpeaker: Carter Rabasa (Box)
+END:VEVENT
+BEGIN:VEVENT
+UID:aidev26-027@aidev26sf
+SUMMARY:[Stage 3] Herding Cats: The Hidden Challenges of Multi-Agent Autonomy
+DTSTART;TZID=America/Los_Angeles:20260428T161500
+DTEND;TZID=America/Los_Angeles:20260428T165500
+LOCATION:Pier 48\, Shed A\, San Francisco\, CA 94158
+DESCRIPTION:Stage: Agent Reliability and Durability\nSpeaker: Vlad Luzin (Thenvoi)
+END:VEVENT
+BEGIN:VEVENT
+UID:aidev26-028@aidev26sf
+SUMMARY:Door Open / Check-in / Breakfast
+DTSTART;TZID=America/Los_Angeles:20260429T080000
+DTEND;TZID=America/Los_Angeles:20260429T090000
+LOCATION:Pier 48\, Shed A\, San Francisco\, CA 94158
+DESCRIPTION:AI Dev 26 x SF – Day 2
+END:VEVENT
+BEGIN:VEVENT
+UID:aidev26-029@aidev26sf
+SUMMARY:[Stage 1] 3rd Era of Software Development: From Tab Completion to Cloud-Native Agent Factories
+DTSTART;TZID=America/Los_Angeles:20260429T090000
+DTEND;TZID=America/Los_Angeles:20260429T094000
+LOCATION:Pier 48\, Shed A\, San Francisco\, CA 94158
+DESCRIPTION:Stage: Software Development in the Age of GenAI – 1\nSpeaker: Amrita Venkatraman (Cursor)
+END:VEVENT
+BEGIN:VEVENT
+UID:aidev26-030@aidev26sf
+SUMMARY:[Stage 2] Autonomous AI Agent in the Wild: What Mission-Critical Deployment Actually Looks Like
+DTSTART;TZID=America/Los_Angeles:20260429T090000
+DTEND;TZID=America/Los_Angeles:20260429T094000
+LOCATION:Pier 48\, Shed A\, San Francisco\, CA 94158
+DESCRIPTION:Stage: Enterprise Agents in Production\nSpeakers: Sanjin Bicanic (Bain & Company)\, Xun Yang (Bain & Company)
+END:VEVENT
+BEGIN:VEVENT
+UID:aidev26-031@aidev26sf
+SUMMARY:[Stage 3] The Loop Was Never the Hard Part
+DTSTART;TZID=America/Los_Angeles:20260429T090000
+DTEND;TZID=America/Los_Angeles:20260429T094000
+LOCATION:Pier 48\, Shed A\, San Francisco\, CA 94158
+DESCRIPTION:Stage: Agent Integration\, Access and Security\nSpeaker: Mike Chambers (AWS)
+END:VEVENT
+BEGIN:VEVENT
+UID:aidev26-032@aidev26sf
+SUMMARY:[Stage 1] The Coding Agent Multiverse of Madness
+DTSTART;TZID=America/Los_Angeles:20260429T094500
+DTEND;TZID=America/Los_Angeles:20260429T102500
+LOCATION:Pier 48\, Shed A\, San Francisco\, CA 94158
+DESCRIPTION:Stage: Software Development in the Age of GenAI – 1\nSpeaker: Ankit Mathur (Databricks)
+END:VEVENT
+BEGIN:VEVENT
+UID:aidev26-033@aidev26sf
+SUMMARY:[Stage 2] The Hidden Cost of AI Velocity and AI Agents: When More Results in Less
+DTSTART;TZID=America/Los_Angeles:20260429T094500
+DTEND;TZID=America/Los_Angeles:20260429T102500
+LOCATION:Pier 48\, Shed A\, San Francisco\, CA 94158
+DESCRIPTION:Stage: Enterprise Agents in Production\nSpeakers: Barun Singh (Andela)\, Kennith Jackson / KJ (Andela)
+END:VEVENT
+BEGIN:VEVENT
+UID:aidev26-034@aidev26sf
+SUMMARY:[Stage 3] The "4-Legged" Identity Challenge
+DTSTART;TZID=America/Los_Angeles:20260429T094500
+DTEND;TZID=America/Los_Angeles:20260429T100500
+LOCATION:Pier 48\, Shed A\, San Francisco\, CA 94158
+DESCRIPTION:Stage: Agent Integration\, Access and Security\nSpeaker: Matthew Xu (Agentic Fabriq)
+END:VEVENT
+BEGIN:VEVENT
+UID:aidev26-035@aidev26sf
+SUMMARY:[Stage 3] The Integration Graph: Context Aware Intelligence
+DTSTART;TZID=America/Los_Angeles:20260429T101000
+DTEND;TZID=America/Los_Angeles:20260429T103000
+LOCATION:Pier 48\, Shed A\, San Francisco\, CA 94158
+DESCRIPTION:Stage: Agent Integration\, Access and Security\nSpeaker: Jugal Anchalia (Refold AI)
+END:VEVENT
+BEGIN:VEVENT
+UID:aidev26-036@aidev26sf
+SUMMARY:[Stage 1] Shipping Agents Safely: Boundaries That Actually Work
+DTSTART;TZID=America/Los_Angeles:20260429T103000
+DTEND;TZID=America/Los_Angeles:20260429T111000
+LOCATION:Pier 48\, Shed A\, San Francisco\, CA 94158
+DESCRIPTION:Stage: Software Development in the Age of GenAI – 1\nSpeaker: Tushar Jain (Docker)
+END:VEVENT
+BEGIN:VEVENT
+UID:aidev26-037@aidev26sf
+SUMMARY:[Stage 2] From Documents to Agents: Building Production-Grade Agentic Systems with ADE
+DTSTART;TZID=America/Los_Angeles:20260429T103000
+DTEND;TZID=America/Los_Angeles:20260429T111000
+LOCATION:Pier 48\, Shed A\, San Francisco\, CA 94158
+DESCRIPTION:Stage: Enterprise Agents in Production\nSpeaker: David Park (LandingAI)
+END:VEVENT
+BEGIN:VEVENT
+UID:aidev26-038@aidev26sf
+SUMMARY:[Stage 3] MarcoPolo – Easy\, Secure Workspace for AI to Work with Your Data
+DTSTART;TZID=America/Los_Angeles:20260429T103500
+DTEND;TZID=America/Los_Angeles:20260429T105500
+LOCATION:Pier 48\, Shed A\, San Francisco\, CA 94158
+DESCRIPTION:Stage: Agent Integration\, Access and Security\nSpeakers: Aman Singla (Immersa)\, Aseem Chandra (Immersa)
+END:VEVENT
+BEGIN:VEVENT
+UID:aidev26-039@aidev26sf
+SUMMARY:[Stage 3] Agents with Wallets? Putting 25\,000 Tools on x402
+DTSTART;TZID=America/Los_Angeles:20260429T110000
+DTEND;TZID=America/Los_Angeles:20260429T112000
+LOCATION:Pier 48\, Shed A\, San Francisco\, CA 94158
+DESCRIPTION:Stage: Agent Integration\, Access and Security\nSpeaker: Ondra Urban (Apify)
+END:VEVENT
+BEGIN:VEVENT
+UID:aidev26-040@aidev26sf
+SUMMARY:Lunch
+DTSTART;TZID=America/Los_Angeles:20260429T113000
+DTEND;TZID=America/Los_Angeles:20260429T130000
+LOCATION:Pier 48\, Shed A\, San Francisco\, CA 94158
+DESCRIPTION:AI Dev 26 x SF – Day 2
+END:VEVENT
+BEGIN:VEVENT
+UID:aidev26-041@aidev26sf
+SUMMARY:[Stage 1] Vibe Coding Master Class
+DTSTART;TZID=America/Los_Angeles:20260429T130000
+DTEND;TZID=America/Los_Angeles:20260429T134000
+LOCATION:Pier 48\, Shed A\, San Francisco\, CA 94158
+DESCRIPTION:Stage: Software Development in the Age of GenAI – 2\nSpeaker: Brandon Middleton (Replit)
+END:VEVENT
+BEGIN:VEVENT
+UID:aidev26-042@aidev26sf
+SUMMARY:[Stage 2] The Identity Crisis of Browser Agents – Securing Human Identities for Agent Use
+DTSTART;TZID=America/Los_Angeles:20260429T130000
+DTEND;TZID=America/Los_Angeles:20260429T132000
+LOCATION:Pier 48\, Shed A\, San Francisco\, CA 94158
+DESCRIPTION:Stage: Agent Actions and Interfaces\nSpeaker: Idan Raman (Anchor Browser)
+END:VEVENT
+BEGIN:VEVENT
+UID:aidev26-043@aidev26sf
+SUMMARY:[Stage 3] Building the Context Engine AI Agents Need
+DTSTART;TZID=America/Los_Angeles:20260429T130000
+DTEND;TZID=America/Los_Angeles:20260429T134000
+LOCATION:Pier 48\, Shed A\, San Francisco\, CA 94158
+DESCRIPTION:Stage: Agent Context and Memory – 1\nSpeaker: Brandon Waselnuk (Unblocked)
+END:VEVENT
+BEGIN:VEVENT
+UID:aidev26-044@aidev26sf
+SUMMARY:[Stage 2] Fullstack Agents & Generative UI with AG-UI
+DTSTART;TZID=America/Los_Angeles:20260429T132500
+DTEND;TZID=America/Los_Angeles:20260429T134500
+LOCATION:Pier 48\, Shed A\, San Francisco\, CA 94158
+DESCRIPTION:Stage: Agent Actions and Interfaces\nSpeaker: Atai Barkai (CopilotKit)
+END:VEVENT
+BEGIN:VEVENT
+UID:aidev26-045@aidev26sf
+SUMMARY:[Stage 1] Deploying AI Code Review at Scale: Turning AI Velocity into a Reliable Quality Gate
+DTSTART;TZID=America/Los_Angeles:20260429T134500
+DTEND;TZID=America/Los_Angeles:20260429T142500
+LOCATION:Pier 48\, Shed A\, San Francisco\, CA 94158
+DESCRIPTION:Stage: Software Development in the Age of GenAI – 2\nSpeaker: Erik Thorelli (CodeRabbit)
+END:VEVENT
+BEGIN:VEVENT
+UID:aidev26-046@aidev26sf
+SUMMARY:[Stage 3] Edge to Cloud Video Anomaly Detection
+DTSTART;TZID=America/Los_Angeles:20260429T134500
+DTEND;TZID=America/Los_Angeles:20260429T142500
+LOCATION:Pier 48\, Shed A\, San Francisco\, CA 94158
+DESCRIPTION:Stage: Agent Context and Memory – 1\nSpeaker: Thierry Damiba (Qdrant)
+END:VEVENT
+BEGIN:VEVENT
+UID:aidev26-047@aidev26sf
+SUMMARY:[Stage 2] Every App Needs a Voice UI. Here's How to Build It.
+DTSTART;TZID=America/Los_Angeles:20260429T135000
+DTEND;TZID=America/Los_Angeles:20260429T141000
+LOCATION:Pier 48\, Shed A\, San Francisco\, CA 94158
+DESCRIPTION:Stage: Agent Actions and Interfaces\nSpeaker: Ashwyn Sharma (Vocal Bridge)
+END:VEVENT
+BEGIN:VEVENT
+UID:aidev26-048@aidev26sf
+SUMMARY:[Stage 2] My Agent Can't Read a PDF?
+DTSTART;TZID=America/Los_Angeles:20260429T141500
+DTEND;TZID=America/Los_Angeles:20260429T145500
+LOCATION:Pier 48\, Shed A\, San Francisco\, CA 94158
+DESCRIPTION:Stage: Agent Actions and Interfaces\nSpeaker: Jerry Liu (LlamaIndex)
+END:VEVENT
+BEGIN:VEVENT
+UID:aidev26-049@aidev26sf
+SUMMARY:[Stage 1] Can LLMs Generate Enterprise Quality Code?
+DTSTART;TZID=America/Los_Angeles:20260429T143000
+DTEND;TZID=America/Los_Angeles:20260429T151000
+LOCATION:Pier 48\, Shed A\, San Francisco\, CA 94158
+DESCRIPTION:Stage: Software Development in the Age of GenAI – 2\nSpeaker: Tom Howlett (Sonar)
+END:VEVENT
+BEGIN:VEVENT
+UID:aidev26-050@aidev26sf
+SUMMARY:[Stage 3] Deterministic Memory: How to Build an AI That Cannot Lie
+DTSTART;TZID=America/Los_Angeles:20260429T143000
+DTEND;TZID=America/Los_Angeles:20260429T145000
+LOCATION:Pier 48\, Shed A\, San Francisco\, CA 94158
+DESCRIPTION:Stage: Agent Context and Memory – 1\nSpeaker: Andrew K. Davies (Harmony8)
+END:VEVENT
+BEGIN:VEVENT
+UID:aidev26-051@aidev26sf
+SUMMARY:[Stage 3] Context is the New Insight: Building Agents with Evolving Context for Enterprise Data
+DTSTART;TZID=America/Los_Angeles:20260429T145500
+DTEND;TZID=America/Los_Angeles:20260429T151500
+LOCATION:Pier 48\, Shed A\, San Francisco\, CA 94158
+DESCRIPTION:Stage: Agent Context and Memory – 1\nSpeaker: Humayun Irshad (Vectara)
+END:VEVENT
+BEGIN:VEVENT
+UID:aidev26-052@aidev26sf
+SUMMARY:Coffee Break
+DTSTART;TZID=America/Los_Angeles:20260429T151500
+DTEND;TZID=America/Los_Angeles:20260429T153000
+LOCATION:Pier 48\, Shed A\, San Francisco\, CA 94158
+DESCRIPTION:AI Dev 26 x SF – Day 2
+END:VEVENT
+BEGIN:VEVENT
+UID:aidev26-053@aidev26sf
+SUMMARY:[Stage 1] Code vs. Staff vs. Quality: The Shift to Agentic Engineering
+DTSTART;TZID=America/Los_Angeles:20260429T153000
+DTEND;TZID=America/Los_Angeles:20260429T161000
+LOCATION:Pier 48\, Shed A\, San Francisco\, CA 94158
+DESCRIPTION:Stage: AI Systems\nSpeaker: Paul Everitt (JetBrains)
+END:VEVENT
+BEGIN:VEVENT
+UID:aidev26-054@aidev26sf
+SUMMARY:[Stage 2] Flower SuperGrid Agents
+DTSTART;TZID=America/Los_Angeles:20260429T153000
+DTEND;TZID=America/Los_Angeles:20260429T161000
+LOCATION:Pier 48\, Shed A\, San Francisco\, CA 94158
+DESCRIPTION:Stage: Foundation Models\nSpeaker: Daniel Beutel (Flower Labs)
+END:VEVENT
+BEGIN:VEVENT
+UID:aidev26-055@aidev26sf
+SUMMARY:[Stage 3] The Agent Data Stack: Why Every AI Agent Needs Its Own Data Stack
+DTSTART;TZID=America/Los_Angeles:20260429T153000
+DTEND;TZID=America/Los_Angeles:20260429T160000
+LOCATION:Pier 48\, Shed A\, San Francisco\, CA 94158
+DESCRIPTION:Stage: Agent Context and Memory – 2\nSpeaker: Luke Kim (Spice AI)
+END:VEVENT
+BEGIN:VEVENT
+UID:aidev26-056@aidev26sf
+SUMMARY:[Stage 3] Why Your AI Agent Forgets What It's Doing (and the 3 Systems That Fix It)
+DTSTART;TZID=America/Los_Angeles:20260429T160500
+DTEND;TZID=America/Los_Angeles:20260429T163500
+LOCATION:Pier 48\, Shed A\, San Francisco\, CA 94158
+DESCRIPTION:Stage: Agent Context and Memory – 2\nSpeaker: Tony Loehr (Cline)
+END:VEVENT
+BEGIN:VEVENT
+UID:aidev26-057@aidev26sf
+SUMMARY:[Stage 1] The Next 100 Agents: Building the Agent-Native Office
+DTSTART;TZID=America/Los_Angeles:20260429T161500
+DTEND;TZID=America/Los_Angeles:20260429T165500
+LOCATION:Pier 48\, Shed A\, San Francisco\, CA 94158
+DESCRIPTION:Stage: AI Systems\nSpeaker: Diamond Bishop (Datadog)
+END:VEVENT
+BEGIN:VEVENT
+UID:aidev26-058@aidev26sf
+SUMMARY:[Stage 2] An End to Manual Tinkering: Optimizing Accuracy\, Cost\, and Latency in Real-World Agents
+DTSTART;TZID=America/Los_Angeles:20260429T161500
+DTEND;TZID=America/Los_Angeles:20260429T165500
+LOCATION:Pier 48\, Shed A\, San Francisco\, CA 94158
+DESCRIPTION:Stage: Foundation Models\nSpeaker: Or Dagan (AI21 Labs)
+END:VEVENT
+BEGIN:VEVENT
+UID:aidev26-059@aidev26sf
+SUMMARY:[Stage 3] Building Recurring\, Governed\, and Embedded Enterprise Workflows
+DTSTART;TZID=America/Los_Angeles:20260429T164000
+DTEND;TZID=America/Los_Angeles:20260429T171000
+LOCATION:Pier 48\, Shed A\, San Francisco\, CA 94158
+DESCRIPTION:Stage: Agent Context and Memory – 2\nSpeaker: João Moura (CrewAI)
+END:VEVENT
+BEGIN:VEVENT
+UID:aidev26-060@aidev26sf
+SUMMARY:[Stage 1] Multi-Model Pipelines: How to Get Better AI Results for Less
+DTSTART;TZID=America/Los_Angeles:20260429T170000
+DTEND;TZID=America/Los_Angeles:20260429T172000
+LOCATION:Pier 48\, Shed A\, San Francisco\, CA 94158
+DESCRIPTION:Stage: AI Systems\nSpeaker: Andrew Filev (Zencoder)
+END:VEVENT
+BEGIN:VEVENT
+UID:aidev26-061@aidev26sf
+SUMMARY:[Stage 2] VibeML: Build your specialized AI model from a prompt – in hours\, not months
+DTSTART;TZID=America/Los_Angeles:20260429T170000
+DTEND;TZID=America/Los_Angeles:20260429T172000
+LOCATION:Pier 48\, Shed A\, San Francisco\, CA 94158
+DESCRIPTION:Stage: Foundation Models\nSpeakers: Manos Koukoumidis (Oumi)\, Stefan Webb (Oumi)
+END:VEVENT
+BEGIN:VEVENT
+UID:aidev26-062@aidev26sf
+SUMMARY:[Stage 3] Why Every Agent Needs a Simulation Sandbox?
+DTSTART;TZID=America/Los_Angeles:20260429T171000
+DTEND;TZID=America/Los_Angeles:20260429T173000
+LOCATION:Pier 48\, Shed A\, San Francisco\, CA 94158
+DESCRIPTION:Stage: Agent Context and Memory – 2\nSpeaker: Andi Partovi (Veris AI)
+END:VEVENT
+BEGIN:VEVENT
+UID:aidev26-063@aidev26sf
+SUMMARY:Happy Hour (Proud Sponsor: AMD)
+DTSTART;TZID=America/Los_Angeles:20260429T173000
+DTEND;TZID=America/Los_Angeles:20260429T183000
+LOCATION:Pier 48\, Shed A\, San Francisco\, CA 94158
+DESCRIPTION:AI Dev 26 x SF – Day 2
+END:VEVENT
+END:VCALENDAR
